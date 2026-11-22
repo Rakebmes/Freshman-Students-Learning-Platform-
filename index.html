@@ -2,124 +2,235 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Freshman Learning Platform - Home</title>
+    <title>Freshman Learning Hub - Home</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
 </head>
 <body>
 
-    <header>
-        <h1>Freshman Learning Platform</h1>
-        
-        <nav>
-            <a href="index.html">Home</a> |
-            <a href="courses.html">Courses</a> |
-            <a href="materials.html">Study Materials</a> |
-            <a href="past-papers.html">Past Papers</a> |
-            <a href="quizzes.html">Quizzes</a> |
-            <a href="learning-resources.html">Learning Resources</a>
-        </nav>
+    <header class="site-header">
+        <div class="container">
+            <h1>Freshman Learning Hub</h1>
+        </div>
     </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <a href="index.html" class="active">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="materials.html">Study Materials</a>
+            <a href="past-papers.html">Past Papers</a>
+            <a href="quizzes.html">Quizzes</a>
+            <a href="learning-resources.html">Learning Resources</a>
+        </div>
+    </nav>
 
     <main>
 
-        <section>
-            <h2>Welcome to Freshman Learning Platform</h2>
-            <p>
-                Freshman Learning Platform is an educational platform designed to help first-year university students
-                access learning resources, course information, practice quizzes, past examination papers,
-                and video lessons in one convenient place.
-            </p>
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Learn. Practice. Excel.</h2>
+
+                <p>
+                    Your one-stop platform for study resources,
+                    past papers, quizzes, and academic support
+                    for freshman students.
+                </p>
+
+                <a href="materials.html" class="button">
+                    Explore Resources
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero-image.png"
+                     alt="Educational books and graduation cap">
+            </div>
+        </section>
+
+        <section class="audio-section card">
+            <h2>Welcome Audio Message</h2>
 
             <p>
-                Our goal is to make learning easier, support academic success, and provide helpful study materials
-                for all freshman courses.
+                Listen to a short welcome message from the
+                Freshman Learning Hub team.
             </p>
+
+            <audio controls>
+                <source src="audio/welcome.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
         </section>
 
         <section>
-    <h2>Welcome Audio Message</h2>
-
-    <p>Listen to a short welcome message from the Freshman Learning Hub team.</p>
-
-    <audio controls>
-        <source src="audio/welcome.mp3" type="audio/mpeg">
-        Your browser does not support the audio element.
-    </audio>
-</section>
-        
-        <section>
             <h2>Quick Access</h2>
-            <ul>
-                <li><a href="courses.html">Browse Available Courses</a></li>
-                <li><a href="materials.html">View Study Materials</a></li>
-                <li><a href="quizzes.html">Practice with Quizzes</a></li>
-                <li><a href="past-papers.html">Access Past Papers</a></li>
-                <li><a href="learning-resources.html">Watch Video Lessons</a></li>
-            </ul>
+
+            <div class="quick-access-grid">
+
+                <article class="card">
+                    <h3>About Us</h3>
+                    <p>Learn more about our platform and mission.</p>
+                    <a href="about.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Study Tips</h3>
+                    <p>Get helpful advice for academic success.</p>
+                    <a href="study-tips.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>FAQ</h3>
+                    <p>Find answers to common questions.</p>
+                    <a href="faq.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Learning Resources</h3>
+                    <p>Explore additional learning materials.</p>
+                    <a href="learning-resources.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Contact Us</h3>
+                    <p>Send questions, suggestions, or feedback.</p>
+                    <a href="contact.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Login</h3>
+                    <p>Access your student account.</p>
+                    <a href="login.html" class="button-secondary">
+                        Open
+                    </a>
+                </article>
+
+            </div>
         </section>
 
         <section>
             <h2>Featured Courses</h2>
 
-            <article>
-                <h3>Communicative English I</h3>
-                <img src="images/communication.jpg"
-                     alt="Students discussing in a classroom"
-                     width="250">
-                <p>
-                    Improve academic writing, speaking, and presentation abilities.
-                </p>
-                <a href="courses.html">View Course Details</a>
-            </article>
+            <div class="featured-courses">
 
-            <article>
-                <h3>General Mathematics</h3>
-                <img src="images/mathematics.jpg"
-                     alt="Mathematics formulas and calculations"
-                     width="250">
-                <p>
-                    Build mathematical skills needed for engineering and science courses.
-                </p>
-                <a href="courses.html">View Course Details</a>
-            </article>
-<article>
-    <h3>General Psychology</h3>
-    <img src="images/psychology.jpg"
-         alt="A book for studying psychology and human behavior"
-         width="250">
-    <p>
-        Learning human behavior, emotions, cognition, and the basic principles of psychology.
-    </p>
-    <a href="courses.html">View Course Details</a>
-</article>
-           
+                <article class="card">
+                    <h3>Communicative English I</h3>
+
+                    <img src="images/communication.jpg"
+                         alt="Students discussing in a classroom">
+
+                    <p>
+                        Improve academic writing,
+                        speaking and presentation
+                        abilities.
+                    </p>
+
+                    <a href="courses.html" class="button-secondary">
+                        View Course Details
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>General Mathematics</h3>
+
+                    <img src="images/mathematics.jpg"
+                         alt="Mathematics formulas and calculations">
+
+                    <p>
+                        Build mathematical skills needed
+                        for engineering and science courses.
+                    </p>
+
+                    <a href="courses.html" class="button-secondary">
+                        View Course Details
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>General Psychology</h3>
+
+                    <img src="images/psychology.jpg"
+                         alt="A book for studying psychology and human behavior">
+
+                    <p>
+                        Learn human behavior,
+                        emotions and cognition.
+                    </p>
+
+                    <a href="courses.html" class="button-secondary">
+                        View Course Details
+                    </a>
+                </article>
+
+            </div>
         </section>
 
         <section>
             <h2>Recently Added Resources</h2>
 
-            <article>
-                <h3>General Physics Chapter 1 Notes</h3>
-                <p>Learn the basic concepts of physics, including measurement, units, and scientific methods.</p>
-                <a href="materials.html">Open Resource</a>
-            </article>
+            <div class="resource-grid">
 
-            <article>
-                <h3>Mathematics Practice Quiz</h3>
-                <p>Test your understanding of basic algebra concepts.</p>
-                <a href="quizzes.html">Try Quiz</a>
-            </article>
+                <article class="card">
+                    <h3>General Physics Chapter 1 Notes</h3>
 
-            <article>
-                <h3>2024 Freshman Past Examination Paper</h3>
-                <p>Practice using previous exam questions.</p>
-                <a href="past-papers.html">View Past Paper</a>
-            </article>
+                    <p>
+                        Learn the basic concepts of physics,
+                        including measurement, units and
+                        scientific methods.
+                    </p>
+
+                    <a href="materials.html" class="button">
+                        Open Resource
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Mathematics Practice Quiz</h3>
+
+                    <p>
+                        Test your understanding of
+                        basic algebra concepts.
+                    </p>
+
+                    <a href="quizzes.html" class="button">
+                        Try Quiz
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>2024 Freshman Past Examination Paper</h3>
+
+                    <p>
+                        Practice using previous
+                        examination questions.
+                    </p>
+
+                    <a href="past-papers.html" class="button">
+                        View Past Paper
+                    </a>
+                </article>
+
+            </div>
         </section>
 
     </main>
 
-    <footer>
-        <p>&copy; 2026 Freshman Learning Platform. Supporting Freshman Success.</p>
+    <footer class="site-footer">
+        <p>
+            &copy; 2026 Freshman Learning Hub.
+            Supporting Freshman Success.
+        </p>
     </footer>
 
 </body>
