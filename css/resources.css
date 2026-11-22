@@ -1,0 +1,64 @@
+/* Learning Resources Page */
+
+/* Introduction Section */
+body > section:first-of-type {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* Video Lessons Section */
+body > section:nth-of-type(2) {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* Individual Video Lessons */
+body > section:nth-of-type(2) article {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+}
+
+/* Video Lesson Headings */
+body > section:nth-of-type(2) article h3 {
+    margin-top: 0;
+}
+
+/* Video Lesson Descriptions */
+body > section:nth-of-type(2) article p {
+    margin-bottom: 20px;
+}
+
+/* Embedded Videos */
+body > section:nth-of-type(2) iframe {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Introduction Image */
+body > section:first-of-type img {
+    display: block;
+    margin: 20px auto;
+}
+
+/* Responsive Layout */
+@media screen and (max-width: 600px) {
+
+    body > section:first-of-type,
+    body > section:nth-of-type(2) {
+        width: 95%;
+    }
+
+    body > section:nth-of-type(2) article {
+        padding: 15px;
+    }
+}
