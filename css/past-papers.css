@@ -1,0 +1,40 @@
+
+/* =========================================
+   PAST PAPERS - BASIC PAGE STYLING
+   ========================================= */
+
+/* Main Container */
+.past-papers-container {
+    padding: var(--spacing-large);
+}
+
+/* Page Title */
+.page-title {
+    text-align: center;
+    margin-bottom: var(--spacing-xl);
+}
+
+/* About Past Papers */
+.about-papers {
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-large);
+    background-color: var(--background-color);
+    border-radius: var(--border-radius-large);
+}
+
+.about-papers h2 {
+    margin-top: 0;
+}
+
+/* Course Sections */
+.course-section {
+    margin-bottom: var(--spacing-xl);
+}
+
+.course-section h2 {
+    margin-bottom: var(--spacing-small);
+}
+
+.course-section p {
+    color: var(--text-light);
+}
