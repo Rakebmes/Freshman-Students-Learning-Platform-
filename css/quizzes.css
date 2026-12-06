@@ -1,0 +1,378 @@
+/* =========================================
+   quizzes.css - Practice Quizzes page
+   Uses the shared variables, .card, .button and
+   .button-secondary from style.css.
+   ========================================= */
+
+
+/* =========================================
+   1. HEADER
+   ========================================= */
+
+/* The site name is a <p>, because the page's only <h1> is inside <main>.
+   This gives it the same look as the shared header heading. */
+.site-header p {
+    margin: 0;
+    font-size: var(--font-size-heading);
+    font-weight: bold;
+}
+
+
+/* =========================================
+   2. PAGE INTRODUCTION (hero)
+   A gradient made from two shared colors
+   ========================================= */
+
+.quiz-intro {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+    margin-bottom: var(--spacing-xl);
+    padding: var(--spacing-xl);
+    border-bottom: 4px solid var(--accent-color);
+    border-radius: var(--border-radius-large);
+    background: linear-gradient(135deg, var(--primary-dark), var(--primary-light));
+    box-shadow: var(--box-shadow);
+    color: var(--surface-color);
+}
+
+.quiz-intro h1 {
+    margin-top: 0;
+    font-size: calc(var(--font-size-heading) * 1.3);
+    color: var(--surface-color);
+}
+
+.quiz-intro p {
+    margin-bottom: 0;
+    font-size: var(--font-size-large);
+}
+
+.quiz-intro img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   3. SECTION HEADINGS
+   Small accent bar under each <h2>
+   ========================================= */
+
+main h2::after {
+    content: "";
+    display: block;
+    width: calc(var(--spacing-xl) * 2);
+    height: 4px;
+    margin-top: var(--spacing-small);
+    border-radius: var(--border-radius);
+    background-color: var(--accent-color);
+}
+
+
+/* =========================================
+   4. QUIZ LINKS (shared button classes)
+   ========================================= */
+
+.quiz-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-medium);
+    margin: 0 0 var(--spacing-xl);
+    padding: 0;
+    list-style: none;
+}
+
+.quiz-links .button:focus-visible,
+.quiz-actions .button:focus-visible {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+
+/* =========================================
+   5. NOTE
+   ========================================= */
+
+.note {
+    padding: var(--spacing-medium);
+    border-left: 4px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+}
+
+
+/* =========================================
+   6. QUIZ CARDS
+   ========================================= */
+
+.quiz-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: var(--spacing-large);
+    margin-bottom: var(--spacing-xl);
+}
+
+.quiz-card {
+    display: flex;
+    flex-direction: column;
+    border-top: 4px solid var(--primary-color);
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quiz-card:hover {
+    border-color: var(--primary-light);
+    box-shadow: var(--box-shadow), var(--box-shadow), var(--box-shadow);
+    transform: translateY(-3px);
+}
+
+/* Highlights the card that was opened from the quiz links */
+.quiz-card:target {
+    outline: 2px solid var(--accent-color);
+}
+
+.quiz-image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    margin-bottom: var(--spacing-medium);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+}
+
+/* "Level / Questions" label shown as a small badge */
+.quiz-meta {
+    align-self: flex-start;
+    margin: 0 0 var(--spacing-medium);
+    padding: 2px var(--spacing-medium);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-large);
+    background-color: var(--background-color);
+    font-size: var(--font-size-small);
+    font-weight: bold;
+    color: var(--primary-light);
+}
+
+.quiz-card form {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    gap: var(--spacing-medium);
+}
+
+
+/* =========================================
+   7. QUESTIONS AND ANSWER OPTIONS
+   ========================================= */
+
+.quiz-question {
+    min-width: 0;
+    margin: 0;
+    padding: var(--spacing-medium);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius-large);
+}
+
+.quiz-question legend {
+    padding: 0 var(--spacing-small);
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.quiz-options {
+    display: grid;
+    gap: var(--spacing-small);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.quiz-options li {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-small);
+    padding: var(--spacing-small) var(--spacing-medium);
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.quiz-options li:hover {
+    border-color: var(--primary-light);
+    background-color: var(--surface-color);
+}
+
+/* Selected answer */
+.quiz-options li:has(input:checked) {
+    border-color: var(--primary-color);
+    background-color: var(--surface-color);
+    box-shadow: inset 4px 0 0 var(--accent-color);
+    font-weight: bold;
+}
+
+/* Keyboard focus */
+.quiz-options li:focus-within {
+    outline: 2px solid var(--primary-light);
+}
+
+/* Radio buttons must not use the full-width input style */
+.quiz-options input[type="radio"] {
+    flex-shrink: 0;
+    width: var(--spacing-medium);
+    height: var(--spacing-medium);
+    margin: 0;
+    padding: 0;
+    accent-color: var(--primary-color);
+}
+
+.quiz-options input[type="radio"]:focus {
+    outline: none;
+}
+
+.quiz-options label {
+    flex: 1;
+    margin: 0;
+    cursor: pointer;
+}
+
+.quiz-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-small);
+    margin-top: auto;
+}
+
+.quiz-actions .button {
+    flex: 1 1 auto;
+    text-align: center;
+}
+
+
+/* =========================================
+   8. TIPS AND ANSWER KEY
+   ========================================= */
+
+.quiz-extras {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-large);
+    align-items: start;
+}
+
+.quiz-extras h2 {
+    margin-top: 0;
+}
+
+.quiz-tips {
+    border-top: 4px solid var(--accent-color);
+}
+
+.quiz-tips li {
+    margin-bottom: var(--spacing-small);
+}
+
+.answer-key {
+    border-top: 4px solid var(--success-color);
+}
+
+.answer-key > ul {
+    display: grid;
+    gap: var(--spacing-medium);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.answer-key > ul > li {
+    padding-left: var(--spacing-medium);
+    border-left: 4px solid var(--border-color);
+}
+
+.answer-key ol {
+    margin: var(--spacing-small) 0 0;
+    padding-left: var(--spacing-large);
+}
+
+
+/* =========================================
+   9. LARGE SCREENS
+   ========================================= */
+
+/* Keeps the quiz images level when a title wraps onto two lines */
+@media screen and (min-width: 769px) {
+
+    .quiz-card h3 {
+        min-height: calc(2 * 1.3em);
+    }
+}
+
+
+/* =========================================
+   10. RESPONSIVE DESIGN
+   ========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .quiz-intro,
+    .quiz-extras {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-intro {
+        padding: var(--spacing-large);
+    }
+
+    .quiz-intro h1 {
+        font-size: var(--font-size-heading);
+    }
+
+    .quiz-intro img {
+        max-height: 200px;
+    }
+
+    .quiz-card:hover {
+        transform: none;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .site-header p {
+        font-size: var(--font-size-large);
+    }
+
+    .quiz-intro {
+        padding: var(--spacing-medium);
+    }
+
+    .quiz-intro h1 {
+        font-size: 24px;
+    }
+
+    .quiz-intro p {
+        font-size: var(--font-size-normal);
+    }
+
+    .quiz-links {
+        gap: var(--spacing-small);
+    }
+
+    .quiz-card {
+        padding: var(--spacing-medium);
+    }
+
+    .quiz-image {
+        height: 130px;
+    }
+
+    .quiz-question {
+        padding: var(--spacing-small);
+    }
+
+    .quiz-extras .card {
+        padding: var(--spacing-medium);
+    }
+}
