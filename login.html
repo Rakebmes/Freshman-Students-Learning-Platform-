@@ -5,8 +5,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Login to access Psychology, Global Trends, and History courses, study materials, quizzes, and learning resources on Freshman Learning Hub.">
+    <meta name="description" content="Sign in to Freshman Learning Hub to access your courses, study materials, past papers, and quizzes.">
+
     <title>Student Login | Freshman Learning Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -16,7 +19,7 @@
         <p>Your gateway to learning and academic success.</p>
     </header>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="courses.html">Courses</a></li>
@@ -25,12 +28,14 @@
             <li><a href="quizzes.html">Quizzes</a></li>
             <li><a href="learning-resources.html">Learning Resources</a></li>
             <li><a href="login.html" aria-current="page">Login</a></li>
+            <li><a href="register.html">Register</a></li>
         </ul>
     </nav>
 
     <main>
 
         <section>
+
             <h2>Welcome Back!</h2>
 
             <p>
@@ -47,7 +52,8 @@
             <form action="#" method="post" autocomplete="on">
 
                 <fieldset>
-                    <legend><strong>Student Login</strong></legend>
+
+                    <legend>Student Login</legend>
 
                     <p>
                         <label for="email">Email Address:</label>
@@ -86,10 +92,6 @@
                     </p>
 
                     <p>
-                        <a href="forgot-password.html">Forgot your password?</a>
-                    </p>
-
-                    <p>
                         <button type="submit">Login</button>
                         <button type="reset">Clear</button>
                     </p>
@@ -97,9 +99,11 @@
                 </fieldset>
 
             </form>
+
         </section>
 
         <section>
+
             <h2>New to Freshman Learning Hub?</h2>
 
             <p>
@@ -117,6 +121,7 @@
                 <strong>Don't have an account?</strong>
                 <a href="register.html">Register here</a>
             </p>
+
         </section>
 
     </main>
@@ -126,5 +131,4 @@
     </footer>
 
 </body>
-
 </html>
