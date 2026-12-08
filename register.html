@@ -1,56 +1,130 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
-    <title>Register - Freshman Learning Hub</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a Freshman Learning Hub student account to access courses, study materials, past papers, and quizzes.">
+
+    <title>Student Registration | Freshman Learning Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
     <header>
         <h1>Freshman Learning Hub</h1>
+        <p>Your gateway to learning and academic success.</p>
     </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="courses.html">Courses</a>
-        <a href="materials.html">Study Materials</a>
-        <a href="past-papers.html">Past Papers</a>
-        <a href="quizzes.html">Quizzes</a>
-        <a href="learning-resources.html">Learning Resources</a>
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="materials.html">Study Materials</a></li>
+            <li><a href="past-papers.html">Past Papers</a></li>
+            <li><a href="quizzes.html">Quizzes</a></li>
+            <li><a href="learning-resources.html">Learning Resources</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html" aria-current="page">Register</a></li>
+        </ul>
     </nav>
 
     <main>
-        <h2>Student Registration</h2>
-        <p>Create an account to access learning materials and resources.</p>
 
-        <form action="#" method="post">
-            <p>
-                <label for="fullname">Full Name:</label>
-                <input type="text" id="fullname" name="fullname" autocomplete="name" required>
-            </p>
+        <section>
+
+            <h2>Student Registration</h2>
 
             <p>
-                <label for="email">Email Address:</label>
-                <input type="email" id="email" name="email" autocomplete="email" required>
+                Create a student account to access course materials,
+                previous examination papers, quizzes, and other
+                learning resources on Freshman Learning Hub.
             </p>
+
+            <form action="#" method="post" autocomplete="on">
+
+                <fieldset>
+
+                    <legend>Create Your Account</legend>
+
+                    <p>
+                        <label for="fullname">Full Name:</label>
+                        <br>
+                        <input
+                            type="text"
+                            id="fullname"
+                            name="fullname"
+                            placeholder="Enter your full name"
+                            autocomplete="name"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="email">Email Address:</label>
+                        <br>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Enter your email address"
+                            autocomplete="email"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="password">Password:</label>
+                        <br>
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Create a password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <label for="confirm-password">Confirm Password:</label>
+                        <br>
+                        <input
+                            type="password"
+                            id="confirm-password"
+                            name="confirm-password"
+                            placeholder="Confirm your password"
+                            autocomplete="new-password"
+                            minlength="8"
+                            required
+                        >
+                    </p>
+
+                    <p>
+                        <button type="submit">Create Account</button>
+                        <button type="reset">Clear</button>
+                    </p>
+
+                </fieldset>
+
+            </form>
 
             <p>
-                <label for="password">Password:</label>
-                <input type="password" id="password" name="password" autocomplete="new-password" required>
+                Already have an account?
+                <a href="login.html">Login here</a>
             </p>
 
-            <p>
-                <label for="confirm-password">Confirm Password:</label>
-                <input type="password" id="confirm-password" name="confirm-password" autocomplete="new-password" required>
-            </p>
+        </section>
 
-            <button type="submit">Register</button>
-        </form>
-
-        <p>Already have an account? <a href="login.html">Login here</a></p>
     </main>
+
+    <footer>
+        <p>&copy; 2026 Freshman Learning Hub. All rights reserved.</p>
+    </footer>
 
 </body>
 </html>
-
