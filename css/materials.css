@@ -1,0 +1,155 @@
+/* =========================================
+   materials.css - Study Materials page
+   ========================================= */
+
+
+
+.site-header .site-name {
+    margin: 0;
+    font-size: var(--font-size-heading);
+    font-weight: bold;
+}
+
+
+/* =========================================
+   2. PAGE SECTIONS
+   ========================================= */
+
+main section {
+    margin-bottom: var(--spacing-xl);
+}
+
+main section:last-child {
+    margin-bottom: 0;
+}
+
+
+/* =========================================
+   3. PAGE INTRODUCTION
+   ========================================= */
+
+.materials-intro {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+    padding: var(--spacing-xl);
+    border-radius: var(--border-radius-large);
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.materials-intro h1 {
+    margin-top: 0;
+    color: var(--surface-color);
+}
+
+.materials-intro p {
+    margin-bottom: 0;
+    font-size: var(--font-size-large);
+}
+
+.materials-intro img {
+    width: 100%;
+    max-height: 260px;
+    object-fit: cover;
+    border-radius: var(--border-radius);
+}
+
+
+/* =========================================
+   4. COURSE LINKS
+   ========================================= */
+
+.course-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-small);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+
+/* =========================================
+   5. NOTE
+   ========================================= */
+
+.note {
+    padding: var(--spacing-medium);
+    border-left: 4px solid var(--accent-color);
+    border-radius: var(--border-radius);
+    background-color: var(--background-color);
+}
+
+
+/* =========================================
+   6. MATERIAL CARDS
+   ========================================= */
+
+.materials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: var(--spacing-large);
+}
+
+.material-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.material-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    margin-bottom: var(--spacing-medium);
+    border-radius: var(--border-radius);
+}
+
+.course-code {
+    margin: 0 0 var(--spacing-medium);
+    font-size: var(--font-size-small);
+    font-weight: bold;
+    color: var(--text-light);
+}
+
+/* Lists of files inside each card */
+.file-links {
+    margin: 0 0 var(--spacing-medium);
+    padding: 0;
+    list-style: none;
+}
+
+.file-links li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-small);
+    padding: var(--spacing-small) 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.file-links li:last-child {
+    border-bottom: none;
+}
+
+/* Pushes the button to the bottom so all cards line up */
+.material-card .button {
+    align-self: flex-start;
+    margin-top: auto;
+}
+
+
+/* =========================================
+   7. HOW TO USE
+   ========================================= */
+
+.study-steps ol {
+    padding-left: var(--spacing-large);
+}
+
+.study-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-medium);
+}
